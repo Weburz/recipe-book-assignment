@@ -14,7 +14,7 @@ uvicorn = "^0.54.0"
 
 [tool.poetry.group.code-quality.dependencies]
 mypy = "^2.4.1"
-ruff = "^0.17.3"
+ruff = "^0.17.6"
 black = "^26.10.1"
 
 
